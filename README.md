@@ -357,6 +357,7 @@ For detailed setup instructions, see [`mcp-servers/README.md`](mcp-servers/READM
 
 ### Community MCP Servers
 
+- [BGPT MCP](https://github.com/connerlambden/bgpt-mcp) - Scientific paper search with structured experimental data
 - [Docker MCP Server](https://github.com/community/mcp-docker) - Docker container management
 - [AWS MCP Server](https://github.com/community/mcp-aws) - AWS service interactions
 - [Jira MCP Server](https://github.com/community/mcp-jira) - Jira ticket management
