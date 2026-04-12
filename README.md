@@ -365,6 +365,8 @@ For detailed setup instructions, see [`mcp-servers/README.md`](mcp-servers/READM
 ## Community Tools
 
 > Third-party tools and alternatives for Gemini CLI
+- [toprank](https://github.com/nowork-studio/toprank) - Open-source SEO & Google Ads plugin for Claude Code (also works with Gemini CLI via MCP). Meta tags, schema markup, keyword bids, and CMS content pushes.
+
 
 ### Go-based Tools
 
