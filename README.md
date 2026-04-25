@@ -361,6 +361,7 @@ For detailed setup instructions, see [`mcp-servers/README.md`](mcp-servers/READM
 - [AWS MCP Server](https://github.com/community/mcp-aws) - AWS service interactions
 - [Jira MCP Server](https://github.com/community/mcp-jira) - Jira ticket management
 - [Sentry MCP Server](https://mcp.sentry.dev/mcp) - Error tracking and performance monitoring
+- [prompt-to-asset](https://github.com/MohamedAbdallah-14/prompt-to-asset) - Routes image-generation prompts to 30+ models — DALL-E, Stable Diffusion, Flux, Midjourney, and more — through a single MCP server. `npm install -g prompt-to-asset`
 
 ## Community Tools
 
@@ -396,6 +397,11 @@ For detailed setup instructions, see [`mcp-servers/README.md`](mcp-servers/READM
 - **Features**: Lightweight Node.js implementation, minimal dependencies
 - **Best for**: Simple integrations, custom JavaScript workflows
 - **Installation**: Available as Node.js package
+
+#### [unslop](https://github.com/MohamedAbdallah-14/unslop)
+- **Features**: Strips AI writing patterns from text output — removes filler phrases, passive hedges, and LLM tics
+- **Best for**: Cleaning up AI-generated content before publishing or committing
+- **Installation**: `npm install -g unslop`
 
 ## GEMINI.md Templates
 
