@@ -368,6 +368,11 @@ For detailed setup instructions, see [`mcp-servers/README.md`](mcp-servers/READM
 
 ### Go-based Tools
 
+#### [luoyuctl/agenttrace](https://github.com/luoyuctl/agenttrace)
+- **Features**: Local TUI observability for Gemini CLI and other coding-agent sessions, including tokens, cost, tool failures, latency, anomalies, diffs, and CI evidence
+- **Best for**: Auditing Gemini CLI runs and comparing session health across local AI coding agents
+- **Installation**: `go install github.com/luoyuctl/agenttrace/cmd/agenttrace@latest`
+
 #### [eliben/gemini-cli](https://github.com/eliben/gemini-cli)
 - **Features**: Advanced embedding support, SQLite storage, token counting
 - **Best for**: Data analysis, similarity search, embedding workflows
