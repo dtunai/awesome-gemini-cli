@@ -361,6 +361,7 @@ For detailed setup instructions, see [`mcp-servers/README.md`](mcp-servers/READM
 - [AWS MCP Server](https://github.com/community/mcp-aws) - AWS service interactions
 - [Jira MCP Server](https://github.com/community/mcp-jira) - Jira ticket management
 - [Sentry MCP Server](https://mcp.sentry.dev/mcp) - Error tracking and performance monitoring
+- [TWZRD Agent Intel](https://intel.twzrd.xyz) - Trust scoring for AI agents on Solana; verify wallet identity before x402 micropayments. MCP config: `{"mcpServers":{"twzrd-agent-intel":{"url":"https://intel.twzrd.xyz/mcp"}}}`
 
 ## Community Tools
 
