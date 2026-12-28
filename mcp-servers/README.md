@@ -21,6 +21,7 @@ cp mcp-servers/team-config.json ~/.gemini/settings.json
 - **`github.json`** - GitHub integration
 - **`sqlite.json`** - SQLite database operations  
 - **`sentry.json`** - Error tracking and monitoring
+- **`linkedcamp.json`** - LinkedIn and email outreach: campaigns, unified inbox, leads and analytics ([LinkedCamp](https://www.linkedcamp.com))
 
 ### Combined Configurations
 
