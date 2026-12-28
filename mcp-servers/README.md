@@ -21,6 +21,7 @@ cp mcp-servers/team-config.json ~/.gemini/settings.json
 - **`github.json`** - GitHub integration
 - **`sqlite.json`** - SQLite database operations  
 - **`sentry.json`** - Error tracking and monitoring
+- **`leadsets.json`** - B2B contact & company search, enrichment, email verification, and website scraping ([Leadsets](https://www.leadsets.ai))
 
 ### Combined Configurations
 
