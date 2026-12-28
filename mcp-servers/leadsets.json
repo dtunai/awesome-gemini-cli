@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "leadsets": {
+      "httpUrl": "https://mcp.leadsets.ai",
+      "headers": {
+        "Authorization": "Bearer $LEADSETS_API_KEY"
+      }
+    }
+  }
+}
